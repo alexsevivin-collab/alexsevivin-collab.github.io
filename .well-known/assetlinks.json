@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.alexsevivin_collab.twa",
+        "sha256_cert_fingerprints": ["BC:13:86:FF:3F:AA:84:D8:5C:9C:A0:C7:51:1C:EA:B0:69:3B:AC:9F:52:DE:C3:F3:CA:E9:41:F3:66:42:FC:24"]
+      }
+    }]
